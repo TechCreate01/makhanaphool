@@ -76,13 +76,13 @@ export function ProductDetail({ product, related }: { product: Product; related:
   const gallery: Gallery[] = isBundle
     ? [
         { type: "photo", src: asset("/images/gift-box.jpg"), alt: `${product.name} gift box` },
-        { type: "front" },
-        { type: "back" },
+        { type: "photo", src: asset("/images/makhana-bowl.jpg"), alt: "Roasted makhana close-up" },
+        { type: "photo", src: asset("/images/roasting.jpg"), alt: "Makhana roasting process" },
       ]
     : [
-        { type: "front" },
-        { type: "back" },
+        { type: "photo", src: asset(product.image!), alt: product.name },
         { type: "photo", src: asset("/images/makhana-bowl.jpg"), alt: "Roasted makhana close-up" },
+        { type: "photo", src: asset("/images/roasting.jpg"), alt: "Makhana roasting process" },
       ];
 
   function add(goToCheckout = false) {
