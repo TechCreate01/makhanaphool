@@ -7,7 +7,7 @@ import { useCart, useCurrency, useToast } from "@/lib/store";
 import { Pouch } from "./pouch";
 import { Stars } from "./stars";
 
-function lineFor(p: Product, size?: "80g" | "160g") {
+function lineFor(p: Product, size?: "40g" | "80g" | "160g") {
   if (p.kind === "bundle") {
     return {
       slug: p.slug,
@@ -108,7 +108,7 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
             <Stars rating={product.rating} />
             <span className="text-[10px] text-forest/45">({product.reviewCount})</span>
             <span className="ml-auto text-[10px] text-forest/40">
-              {product.kind === "bundle" ? `${product.bundleCount} packs` : "80g · 160g"}
+              {product.kind === "bundle" ? `${product.bundleCount} packs` : "40g · 80g · 160g"}
             </span>
           </div>
         </div>
@@ -123,7 +123,7 @@ function QuickView({ product, onClose }: { product: Product; onClose: () => void
   const { format } = useCurrency();
   const cart = useCart();
   const { notify } = useToast();
-  const [size, setSize] = useState<"80g" | "160g">("80g");
+  const [size, setSize] = useState<"40g" | "80g" | "160g">("80g");
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -165,7 +165,7 @@ function QuickView({ product, onClose }: { product: Product; onClose: () => void
             <span className="font-display text-xl font-bold">{format(price)}</span>
             {product.kind === "single" && (
               <div className="inline-flex rounded-full border hairline p-0.5">
-                {(["80g", "160g"] as const).map((s) => (
+                {(["40g", "80g", "160g"] as const).map((s) => (
                   <button
                     key={s}
                     onClick={() => setSize(s)}

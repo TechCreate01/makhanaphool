@@ -12,7 +12,7 @@ import { asset } from "@/lib/site";
 
 type Gallery = { type: "front" | "back" | "photo"; src?: string; alt?: string };
 
-const sizes = ["80g", "160g"] as const;
+const sizes = ["40g", "80g", "160g"] as const;
 
 function Accordion({
   title,

@@ -6,7 +6,7 @@ export type Category =
   | "variety"
   | "gift";
 
-export type Size = "80g" | "160g";
+export type Size = "40g" | "80g" | "160g";
 
 export type Review = {
   name: string;
@@ -71,7 +71,7 @@ function single(p: Omit<Product, "kind" | "prices" | "nutrition" | "ingredients"
 }): Product {
   return {
     kind: "single",
-    prices: { "80g": 9.5, "160g": 16 },
+    prices: { "40g": 5.5, "80g": 9.5, "160g": 16 },
     nutrition,
     ingredients: p.ingredients ?? `${baseIngredients}.`,
     allergens: p.allergens ?? "May contain traces of milk, mustard and sesame.",
