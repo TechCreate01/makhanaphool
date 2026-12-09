@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { Product } from "@/lib/products";
 import { useCart, useCurrency, useToast } from "@/lib/store";
+import Image from "next/image";
+import { asset } from "@/lib/site";
 import { Pouch } from "./pouch";
 import { Stars } from "./stars";
 
@@ -55,14 +57,26 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
               {product.isNew ? "New arrival" : "Bestseller"}
             </span>
           )}
-          <Link href={`/product/${product.slug}`} className="absolute inset-0 grid place-items-center p-8" aria-label={product.name}>
-            <Pouch
-              name={product.name}
-              color={product.color}
-              weight={product.kind === "bundle" ? "" : "80g"}
-              intensity={product.intensity}
-              className="h-[82%] w-auto drop-shadow-[0_18px_24px_rgba(20,52,42,0.16)] transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-2 group-hover:scale-[1.04]"
-            />
+          <Link href={`/product/${product.slug}`} className="absolute inset-0" aria-label={product.name}>
+            {product.image ? (
+              <Image
+                src={asset(product.image)}
+                alt={product.name}
+                fill
+                sizes="(min-width: 1024px) 25vw, 50vw"
+                className="object-contain p-6 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-2 group-hover:scale-[1.04]"
+              />
+            ) : (
+              <span className="grid h-full place-items-center p-8">
+                <Pouch
+                  name={product.name}
+                  color={product.color}
+                  weight={product.kind === "bundle" ? "" : "80g"}
+                  intensity={product.intensity}
+                  className="h-[82%] w-auto drop-shadow-[0_18px_24px_rgba(20,52,42,0.16)]"
+                />
+              </span>
+            )}
           </Link>
 
           {saving > 0 && (
@@ -143,7 +157,17 @@ function QuickView({ product, onClose }: { product: Product; onClose: () => void
       <button className="absolute inset-0 bg-forest-deep/45 backdrop-blur-sm" onClick={onClose} aria-label="Close quick view" tabIndex={-1} />
       <div className="animate-rise relative grid max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl bg-paper shadow-2xl sm:grid-cols-2">
         <div className="relative grid min-h-[16rem] place-items-center p-8" style={{ background: product.color.tint }}>
-          <Pouch name={product.name} color={product.color} weight={product.kind === "bundle" ? "" : size} intensity={product.intensity} className="h-64 w-auto" />
+                      {product.image ? (
+              <Image src={asset(product.image)} alt={product.name} fill sizes="(min-width: 640px) 50vw, 100vw" className="object-contain p-6" />
+            ) : (
+              <Pouch
+                name={product.name}
+                color={product.color}
+                weight={product.kind === "bundle" ? "" : size}
+                intensity={product.intensity}
+                className="h-64 w-auto"
+              />
+            )}
         </div>
         <div className="p-6 sm:p-8">
           <div className="flex items-start justify-between">

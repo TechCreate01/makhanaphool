@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { products } from "@/lib/products";
+import Image from "next/image";
+import { asset } from "@/lib/site";
 import { Pouch } from "./pouch";
 import { useCurrency } from "@/lib/store";
 
@@ -42,12 +44,22 @@ export function FlavourExplorer() {
             className="absolute inset-8 rounded-t-[8rem] rounded-b-2xl opacity-40"
             style={{ background: `radial-gradient(ellipse at 50% 80%, ${flavour.color.base}, transparent 70%)` }}
           />
-          <Pouch
-            name={flavour.name}
-            color={flavour.color}
-            intensity={flavour.intensity}
-            className="relative h-[15rem] w-auto drop-shadow-[0_24px_30px_rgba(20,52,42,0.2)] md:h-[19rem]"
-          />
+          {flavour.image ? (
+            <Image
+              src={asset(flavour.image)}
+              alt={flavour.name}
+              width={400}
+              height={540}
+              className="relative h-[15rem] w-auto object-contain drop-shadow-[0_24px_30px_rgba(20,52,42,0.2)] md:h-[19rem]"
+            />
+          ) : (
+            <Pouch
+              name={flavour.name}
+              color={flavour.color}
+              intensity={flavour.intensity}
+              className="relative h-[15rem] w-auto drop-shadow-[0_24px_30px_rgba(20,52,42,0.2)] md:h-[19rem]"
+            />
+          )}
         </div>
 
         <div className="flex flex-col justify-center p-7 md:p-12" style={{ color: flavour.color.ink }}>

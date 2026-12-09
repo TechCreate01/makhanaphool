@@ -28,6 +28,7 @@ export type Product = {
   intensity: number; // 1–5
   notes: string[];
   color: { base: string; deep: string; tint: string; ink: string };
+  image?: string;
   prices: Record<Size, number> | null;
   bundlePrice?: number;
   bundleCount?: number;
@@ -71,6 +72,7 @@ function single(p: Omit<Product, "kind" | "prices" | "nutrition" | "ingredients"
 }): Product {
   return {
     kind: "single",
+    image: `/images/pack-${p.slug}.jpg`,
     prices: { "40g": 5.5, "80g": 9.5, "160g": 16 },
     nutrition,
     ingredients: p.ingredients ?? `${baseIngredients}.`,
@@ -382,6 +384,7 @@ export const allProducts: Product[] = [
     tagline: b.tagline,
     description: b.description,
     story: b.includes.join(" · "),
+    image: "/images/gift-box.jpg",
     intensity: 0,
     notes: b.includes,
     color: [

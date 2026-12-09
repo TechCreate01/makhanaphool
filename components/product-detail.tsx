@@ -120,14 +120,14 @@ export function ProductDetail({ product, related }: { product: Product; related:
             className="relative grid aspect-[4/5] place-items-center overflow-hidden rounded-t-[13rem] rounded-b-2xl"
             style={{ background: product.color.tint }}
           >
-            {gallery[activeImage].type === "photo" ? (
+            {gallery[activeImage].type === "photo" || (gallery[activeImage].type === "front" && product.image) ? (
               <Image
-                src={gallery[activeImage].src!}
+                src={gallery[activeImage].type === "photo" ? gallery[activeImage].src! : asset(product.image!)}
                 alt={gallery[activeImage].alt ?? product.name}
                 fill
                 priority
                 sizes="(min-width: 1024px) 50vw, 100vw"
-                className="object-cover"
+                className="object-contain p-6"
               />
             ) : (
               <Pouch
@@ -163,8 +163,8 @@ export function ProductDetail({ product, related }: { product: Product; related:
                 }`}
                 style={{ background: product.color.tint }}
               >
-                {g.type === "photo" ? (
-                  <Image src={g.src!} alt="" fill sizes="64px" className="object-cover" />
+                {g.type === "photo" || (g.type === "front" && product.image) ? (
+                  <Image src={g.type === "photo" ? g.src! : asset(product.image!)} alt="" fill sizes="64px" className="object-contain p-1" />
                 ) : (
                   <Pouch
                     name={product.name}
@@ -422,15 +422,19 @@ function ProductCardMini({ product }: { product: Product }) {
   return (
     <Link href={`/product/${product.slug}`} className="group">
       <div
-        className="grid aspect-[4/5] place-items-center overflow-hidden rounded-t-[7rem] rounded-b-lg p-5"
+        className="relative grid aspect-[4/5] place-items-center overflow-hidden rounded-t-[7rem] rounded-b-lg"
         style={{ background: product.color.tint }}
       >
-        <Pouch
-          name={product.name}
-          color={product.color}
-          weight=""
-          className="h-[80%] w-auto transition-transform duration-500 group-hover:-translate-y-1.5"
-        />
+        {product.image ? (
+          <Image src={asset(product.image)} alt={product.name} fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-contain p-4 transition-transform duration-500 group-hover:-translate-y-1.5" />
+        ) : (
+          <Pouch
+            name={product.name}
+            color={product.color}
+            weight=""
+            className="h-[80%] w-auto transition-transform duration-500 group-hover:-translate-y-1.5"
+          />
+        )}
       </div>
       <div className="mt-3 flex items-start justify-between gap-2">
         <div>
