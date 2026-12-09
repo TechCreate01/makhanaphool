@@ -12,7 +12,7 @@ import { Pouch } from "@/components/pouch";
 import { asset } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "A Better Way to Snack",
+  title: "MAKHO — A Better Way to Snack",
   description:
     "Premium roasted makhana in ten globally inspired flavours. Light, crunchy, small-batch snacking — delivered from India to the US, UK, Canada, UAE, Australia and the EU.",
   alternates: { canonical: "/" },

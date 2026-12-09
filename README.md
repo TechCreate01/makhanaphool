@@ -1,8 +1,8 @@
-# MakhanaPhool
+# MAKHO
 
 Premium flavoured makhana storefront built with Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS v4.
 
-**Live site:** https://techcreate01.github.io/makhanaphool/
+**Live site:** https://techcreate01.github.io/makho/
 
 ## Run locally
 
@@ -13,11 +13,11 @@ npm run dev      # http://localhost:3000
 
 ## Build & deploy (GitHub Pages)
 
-The site is a static export served from the `gh-pages` branch at `/makhanaphool/`.
+The site is a static export served from the `gh-pages` branch at `/makho/`.
 
 ```bash
-NEXT_PUBLIC_BASE_PATH=/makhanaphool \
-NEXT_PUBLIC_SITE_URL=https://techcreate01.github.io/makhanaphool \
+NEXT_PUBLIC_BASE_PATH=/makho \
+NEXT_PUBLIC_SITE_URL=https://techcreate01.github.io/makho \
 npm run build
 
 # publish the exported site
