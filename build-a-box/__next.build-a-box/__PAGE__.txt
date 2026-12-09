@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/makho/_next/static/chunks/3ust1fik05phy.js"
+4:"/makho/_next/static/chunks/0-muz0au30x0h.js"
+5:"/makho/_next/static/chunks/2g-jkaz8dvmj2.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:"/makho/_next/static/chunks/0z12b77u7u661.js"
+d:I[26707,["$3","$4","$5","$c"],"BoxBuilder"]
+e:I[97367,["$3","$4","$5"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4","$5"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"border-b hairline bg-cream-deep/50","children":["$","div",null,{"className":"shell py-14 md:py-20","children":[["$","p",null,{"className":"eyebrow text-forest/45","children":"Build your own"}],["$","h1",null,{"className":"mt-3 max-w-3xl font-display text-[clamp(2.4rem,5.5vw,4.5rem)] leading-[0.95] font-bold tracking-tight","children":"Your box. Your rules."}],["$","p",null,{"className":"mt-5 max-w-xl text-sm leading-relaxed text-forest/60","children":"Pick a box size, fill it with any of the ten flavours, and see the price update as you go. Boxes ship in our rigid gift packaging with a tasting card."}]]}]}],["$","section",null,{"className":"shell py-10 md:py-16","children":["$","$Ld",null,{}]}]],[["$","script","script-0",{"src":"/makho/_next/static/chunks/0z12b77u7u661.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$a"}}]]
+1:[["children",{"s":"build-a-box","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#14342a"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Build Your Own Snack Box · MAKHO"}],["$","meta","1",{"name":"description","content":"Choose your flavours, quantities and box size, then add a custom makhana box to your basket. 4-pack, 6-pack and 10-pack options."}],["$","meta","2",{"name":"keywords","content":"makhana,fox nuts,flavoured makhana,roasted lotus seeds,healthy snacks,premium snack brand,plant based snacks"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://techcreate01.github.io/makho/build-a-box/"}],["$","meta","5",{"property":"og:title","content":"MAKHO — A Better Way to Snack"}],["$","meta","6",{"property":"og:description","content":"Premium roasted makhana, thoughtfully roasted and seasoned with globally inspired flavours."}],["$","meta","7",{"property":"og:site_name","content":"MAKHO"}],["$","meta","8",{"property":"og:image","content":"https://techcreate01.github.io/makho/images/hero-pouches.jpg"}],["$","meta","9",{"property":"og:image:width","content":"1392"}],["$","meta","10",{"property":"og:image:height","content":"752"}],["$","meta","11",{"property":"og:image:alt","content":"MAKHO premium roasted makhana pouches"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"MAKHO — A Better Way to Snack"}],["$","meta","15",{"name":"twitter:description","content":"Premium roasted makhana in ten globally inspired flavours."}],["$","meta","16",{"name":"twitter:image","content":"https://techcreate01.github.io/makho/images/hero-pouches.jpg"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$a"}},"u":"$@17","b":"u199UO6CR0y7Nve0yRBD1"}
+10:null
+17:true
+a:300
+a:C
+8:"$undefined"
+16:"$undefined"
+11:"$undefined"
