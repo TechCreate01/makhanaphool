@@ -72,7 +72,7 @@ function single(p: Omit<Product, "kind" | "prices" | "nutrition" | "ingredients"
 }): Product {
   return {
     kind: "single",
-    image: ["/images/makhana-bowl.jpg", "/images/hero-pouches.jpg", "/images/makhana-extra.jpg", "/images/roasting.jpg"][p.slug.split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 4],
+    image: ["/images/makhana-bowl.jpg", "/images/hero-pouches.jpg", "/images/makhana-extra.jpg", "/images/roasting.jpg", "/images/makhana-spiced.jpg"][p.slug.split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 5],
     prices: { "40g": 5.5, "80g": 9.5, "160g": 16 },
     nutrition,
     ingredients: p.ingredients ?? `${baseIngredients}.`,
