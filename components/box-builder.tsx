@@ -4,6 +4,8 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { products } from "@/lib/products";
 import { useCart, useCurrency, useToast } from "@/lib/store";
+import Image from "next/image";
+import { asset } from "@/lib/site";
 import { Pouch } from "./pouch";
 
 const boxOptions = [
@@ -147,7 +149,11 @@ export function BoxBuilder() {
                   }`}
                 >
                   <div className="relative grid h-32 place-items-center p-3" style={{ background: p.color.tint }}>
-                    <Pouch name={p.name} color={p.color} weight="" intensity={p.intensity} className="h-28 w-auto translate-y-2" />
+                    {p.image ? (
+                      <Image src={asset(p.image)} alt={p.name} fill sizes="(min-width: 1024px) 20vw, 50vw" className="object-contain p-2" />
+                    ) : (
+                      <Pouch name={p.name} color={p.color} weight="" intensity={p.intensity} className="h-28 w-auto translate-y-2" />
+                    )}
                     {qty > 0 && (
                       <span className="absolute top-2 right-2 grid h-6 min-w-6 place-items-center rounded-full bg-forest px-1.5 text-[10px] font-bold text-cream">
                         {qty}

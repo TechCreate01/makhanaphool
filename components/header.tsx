@@ -6,6 +6,9 @@ import { allProducts } from "@/lib/products";
 import { useCart, useCurrency } from "@/lib/store";
 import { Logo } from "./logo";
 import { CurrencySelect } from "./currency-select";
+import Image from "next/image";
+import { asset } from "@/lib/site";
+import { getProduct } from "@/lib/products";
 import { Pouch } from "./pouch";
 import { CartDrawer } from "./cart-drawer";
 
@@ -196,8 +199,15 @@ export function Header() {
                   {results.map((p) => (
                     <li key={p.slug}>
                       <Link href={`/product/${p.slug}`} onClick={() => setSearchOpen(false)} className="flex items-center gap-4 px-5 py-3 transition hover:bg-cream">
-                        <div className="grid h-14 w-11 shrink-0 place-items-center rounded-md" style={{ background: p.color.tint }}>
-                          <Pouch name={p.name} color={p.color} weight={p.kind === "bundle" ? "" : "80g"} className="h-12 w-auto translate-y-1" />
+                        <div className="relative grid h-14 w-11 shrink-0 place-items-center overflow-hidden rounded-md" style={{ background: p.color.tint }}>
+                          {(() => {
+                            const img = getProduct(p.slug)?.image;
+                            return img ? (
+                              <Image src={asset(img)} alt={p.name} fill sizes="44px" className="object-contain p-0.5" />
+                            ) : (
+                              <Pouch name={p.name} color={p.color} weight={p.kind === "bundle" ? "" : "80g"} className="h-12 w-auto translate-y-1" />
+                            );
+                          })()}
                         </div>
                         <div className="min-w-0 flex-1">
                           <p className="truncate text-sm font-semibold">{p.name}</p>

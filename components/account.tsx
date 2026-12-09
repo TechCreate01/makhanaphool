@@ -6,6 +6,8 @@ import { allProducts, products } from "@/lib/products";
 import { getProduct } from "@/lib/products";
 import { loadOrders, orderStatusLabel, ORDERS_EVENT, type Order } from "@/lib/orders";
 import { useCurrency, useToast } from "@/lib/store";
+import Image from "next/image";
+import { asset } from "@/lib/site";
 import { Pouch } from "./pouch";
 
 type Profile = {
@@ -386,8 +388,12 @@ export function Account() {
               <div className="grid grid-cols-2 gap-5 lg:grid-cols-4">
                 {wishlistProducts.map((p) => (
                   <Link key={p!.slug} href={`/product/${p!.slug}`} className="group">
-                    <div className="grid aspect-[4/5] place-items-center rounded-t-[6rem] rounded-b-lg p-6" style={{ background: p!.color.tint }}>
-                      <Pouch name={p!.name} color={p!.color} weight="" className="h-[80%] w-auto" />
+                    <div className="relative grid aspect-[4/5] place-items-center rounded-t-[6rem] rounded-b-lg p-6" style={{ background: p!.color.tint }}>
+                      {p!.image ? (
+                        <Image src={asset(p!.image)} alt={p!.name} fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-contain p-4" />
+                      ) : (
+                        <Pouch name={p!.name} color={p!.color} weight="" className="h-[80%] w-auto" />
+                      )}
                     </div>
                     <p className="mt-3 text-[13px] font-semibold">{p!.name}</p>
                     <p className="text-[11px] text-forest/45">

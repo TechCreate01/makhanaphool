@@ -3,6 +3,9 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useCart, useCurrency, useToast } from "@/lib/store";
+import Image from "next/image";
+import { asset } from "@/lib/site";
+import { getProduct } from "@/lib/products";
 import { Pouch } from "./pouch";
 import { FREE_SHIPPING_THRESHOLD } from "@/lib/shipping";
 
@@ -78,20 +81,27 @@ export function CartDrawer() {
               {cart.lines.map((line) => (
                 <li key={line.key} className="flex gap-4 py-5">
                   <div
-                    className="grid h-24 w-20 shrink-0 place-items-center overflow-hidden rounded-xl"
+                    className="relative grid h-24 w-20 shrink-0 place-items-center overflow-hidden rounded-xl"
                     style={{ background: line.color?.tint ?? "#ece3d4" }}
                   >
-                    <Pouch
-                      name={line.name}
-                      color={{
-                        base: line.color?.base ?? "#d9cbb4",
-                        deep: line.color?.deep ?? "#8a7a5c",
-                        tint: "#fbf8f1",
-                        ink: "#23251f",
-                      }}
-                      weight={line.size}
-                      className="h-[88px] w-auto translate-y-2"
-                    />
+                    {(() => {
+                      const img = getProduct(line.slug)?.image;
+                      return img ? (
+                        <Image src={asset(img)} alt={line.name} fill sizes="80px" className="object-contain p-1" />
+                      ) : (
+                        <Pouch
+                          name={line.name}
+                          color={{
+                            base: line.color?.base ?? "#d9cbb4",
+                            deep: line.color?.deep ?? "#8a7a5c",
+                            tint: "#fbf8f1",
+                            ink: "#23251f",
+                          }}
+                          weight={line.size}
+                          className="h-[88px] w-auto translate-y-2"
+                        />
+                      );
+                    })()}
                   </div>
                   <div className="flex min-w-0 flex-1 flex-col">
                     <div className="flex items-start justify-between gap-3">

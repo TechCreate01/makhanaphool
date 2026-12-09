@@ -6,6 +6,9 @@ import { useMemo, useState } from "react";
 import { useCart, useCurrency } from "@/lib/store";
 import { countries, shippingCost } from "@/lib/shipping";
 import { nextOrderId, saveOrder, type Order } from "@/lib/orders";
+import Image from "next/image";
+import { asset } from "@/lib/site";
+import { getProduct } from "@/lib/products";
 import { Pouch } from "./pouch";
 
 type Fields = Record<string, string>;
@@ -260,13 +263,20 @@ export function Checkout() {
             <ul className="mt-4 divide-y hairline">
               {cart.lines.map((l) => (
                 <li key={l.key} className="flex items-center gap-3 py-3">
-                  <div className="grid h-16 w-12 shrink-0 place-items-center overflow-hidden rounded-md" style={{ background: l.color?.tint ?? "#ece3d4" }}>
-                    <Pouch
-                      name={l.name}
-                      color={{ base: l.color?.base ?? "#d9cbb4", deep: l.color?.deep ?? "#8a7a5c", tint: "#fbf8f1", ink: "#23251f" }}
-                      weight=""
-                      className="h-14 w-auto translate-y-1"
-                    />
+                  <div className="relative grid h-16 w-12 shrink-0 place-items-center overflow-hidden rounded-md" style={{ background: l.color?.tint ?? "#ece3d4" }}>
+                    {(() => {
+                      const img = getProduct(l.slug)?.image;
+                      return img ? (
+                        <Image src={asset(img)} alt={l.name} fill sizes="48px" className="object-contain p-1" />
+                      ) : (
+                        <Pouch
+                          name={l.name}
+                          color={{ base: l.color?.base ?? "#d9cbb4", deep: l.color?.deep ?? "#8a7a5c", tint: "#fbf8f1", ink: "#23251f" }}
+                          weight=""
+                          className="h-14 w-auto translate-y-1"
+                        />
+                      );
+                    })()}
                   </div>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-[12px] font-semibold">{l.name}</p>
