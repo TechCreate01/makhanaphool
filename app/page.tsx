@@ -9,6 +9,7 @@ import { WelcomePopup } from "@/components/welcome-popup";
 import { Reveal } from "@/components/reveal";
 import { Stars } from "@/components/stars";
 import { Pouch } from "@/components/pouch";
+import { asset } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "A Better Way to Snack",
@@ -106,7 +107,7 @@ export default function HomePage() {
       <section className="relative isolate overflow-hidden bg-cream">
         <div className="relative h-[74vh] min-h-[540px] w-full lg:h-[calc(100svh-7rem)]">
           <Image
-            src="/images/hero-pouches.jpg"
+            src={asset("/images/hero-pouches.jpg")}
             alt="MakhanaPhool premium roasted makhana pouches on a warm cream surface"
             fill
             priority
@@ -227,7 +228,7 @@ export default function HomePage() {
           <Reveal className="relative">
             <div className="relative aspect-[4/5] overflow-hidden rounded-t-[14rem] rounded-b-2xl">
               <Image
-                src="/images/makhana-bowl.jpg"
+                src={asset("/images/makhana-bowl.jpg")}
                 alt="Roasted makhana in an olive ceramic bowl"
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
@@ -303,7 +304,7 @@ export default function HomePage() {
             </p>
             <div className="relative mt-10 hidden aspect-[5/4] overflow-hidden rounded-t-[9rem] rounded-b-xl lg:block">
               <Image
-                src="/images/roasting.jpg"
+                src={asset("/images/roasting.jpg")}
                 alt="Hands holding a bowl of freshly roasted makhana"
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
@@ -471,10 +472,10 @@ export default function HomePage() {
         </div>
         <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-5">
           {[
-            { src: "/images/makhana-bowl.jpg", alt: "Close-up of roasted makhana" },
-            { src: "/images/roasting.jpg", alt: "Makhana roasting process" },
-            { src: "/images/gift-box.jpg", alt: "Gift box of makhana" },
-            { src: "/images/hero-pouches.jpg", alt: "MakhanaPhool pouches" },
+            { src: asset("/images/makhana-bowl.jpg"), alt: "Close-up of roasted makhana" },
+            { src: asset("/images/roasting.jpg"), alt: "Makhana roasting process" },
+            { src: asset("/images/gift-box.jpg"), alt: "Gift box of makhana" },
+            { src: asset("/images/hero-pouches.jpg"), alt: "MakhanaPhool pouches" },
           ].map((img) => (
             <div key={img.src} className="group relative aspect-square overflow-hidden rounded-lg">
               <Image src={img.src} alt={img.alt} fill sizes="(min-width: 640px) 20vw, 50vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />

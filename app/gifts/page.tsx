@@ -5,6 +5,7 @@ import { allProducts } from "@/lib/products";
 import { ProductCard } from "@/components/product-card";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { Reveal } from "@/components/reveal";
+import { asset } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Gift Boxes & Corporate Orders",
@@ -47,7 +48,7 @@ export default function GiftsPage() {
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-t-[9rem] rounded-b-2xl">
             <Image
-              src="/images/gift-box.jpg"
+              src={asset("/images/gift-box.jpg")}
               alt="MakhanaPhool premium gift box with four pouches"
               fill
               priority

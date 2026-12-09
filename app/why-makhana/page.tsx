@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
+import { asset } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Why Makhana?",
@@ -53,7 +54,7 @@ export default function WhyMakhanaPage() {
             </div>
           </div>
           <div className="relative min-h-[20rem] lg:min-h-[34rem]">
-            <Image src="/images/makhana-bowl.jpg" alt="Roasted makhana in a bowl" fill priority sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+            <Image src={asset("/images/makhana-bowl.jpg")} alt="Roasted makhana in a bowl" fill priority sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
           </div>
         </div>
       </section>

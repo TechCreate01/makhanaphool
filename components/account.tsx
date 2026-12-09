@@ -246,7 +246,7 @@ export function Account() {
                       {orderStatusLabel[o.status]}
                     </span>
                     <span className="text-sm font-semibold">{format(o.total)}</span>
-                    <Link href={`/order/${o.id}`} className="text-[10px] font-bold tracking-[0.12em] text-forest underline underline-offset-4 uppercase">
+                    <Link href={`/order?id=${o.id}`} className="text-[10px] font-bold tracking-[0.12em] text-forest underline underline-offset-4 uppercase">
                       View
                     </Link>
                   </li>

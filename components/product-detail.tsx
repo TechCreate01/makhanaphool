@@ -8,6 +8,7 @@ import type { Product } from "@/lib/products";
 import { useCart, useCurrency, useToast } from "@/lib/store";
 import { Pouch } from "./pouch";
 import { Stars } from "./stars";
+import { asset } from "@/lib/site";
 
 type Gallery = { type: "front" | "back" | "photo"; src?: string; alt?: string };
 
@@ -74,14 +75,14 @@ export function ProductDetail({ product, related }: { product: Product; related:
 
   const gallery: Gallery[] = isBundle
     ? [
-        { type: "photo", src: "/images/gift-box.jpg", alt: `${product.name} gift box` },
+        { type: "photo", src: asset("/images/gift-box.jpg"), alt: `${product.name} gift box` },
         { type: "front" },
         { type: "back" },
       ]
     : [
         { type: "front" },
         { type: "back" },
-        { type: "photo", src: "/images/makhana-bowl.jpg", alt: "Roasted makhana close-up" },
+        { type: "photo", src: asset("/images/makhana-bowl.jpg"), alt: "Roasted makhana close-up" },
       ];
 
   function add(goToCheckout = false) {

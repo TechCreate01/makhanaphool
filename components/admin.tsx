@@ -271,7 +271,7 @@ export function Admin() {
                   <tbody>
                     {orders.map((o) => (
                       <tr key={o.id} className="border-b hairline last:border-0">
-                        <td className="px-4 py-3"><Link href={`/order/${o.id}`} className="font-semibold underline-offset-2 hover:underline">{o.id}</Link></td>
+                        <td className="px-4 py-3"><Link href={`/order?id=${o.id}`} className="font-semibold underline-offset-2 hover:underline">{o.id}</Link></td>
                         <td className="px-4 py-3 text-forest/50">{new Date(o.createdAt).toLocaleDateString("en-GB")}</td>
                         <td className="px-4 py-3">{o.firstName} {o.lastName}<br /><span className="text-[10px] text-forest/40">{o.email}</span></td>
                         <td className="px-4 py-3 text-forest/60">{o.address.country}</td>

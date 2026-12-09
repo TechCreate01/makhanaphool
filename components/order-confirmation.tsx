@@ -1,18 +1,21 @@
 "use client";
 
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { getOrder, orderStatusLabel, type Order } from "@/lib/orders";
 import { useCurrency } from "@/lib/store";
 
 const steps = ["Order reserved", "Payment", "Packed", "Shipped", "Delivered"];
 
-export function OrderConfirmation({ id }: { id: string }) {
+export function OrderConfirmation() {
+  const searchParams = useSearchParams();
+  const id = searchParams.get("id") ?? "";
   const [order, setOrder] = useState<Order | null | undefined>(undefined);
   const { format } = useCurrency();
 
   useEffect(() => {
-    setOrder(getOrder(id) ?? null);
+    setOrder(id ? getOrder(id) ?? null : null);
   }, [id]);
 
   if (order === undefined) {

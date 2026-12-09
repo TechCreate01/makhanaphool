@@ -5,6 +5,7 @@ import "./globals.css";
 import { Providers } from "@/components/providers";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import { SITE_URL } from "@/lib/site";
 
 const display = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -19,7 +20,7 @@ const sans = Manrope({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://makhanaphool.com";
+const siteUrl = SITE_URL;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -44,13 +45,13 @@ export const metadata: Metadata = {
     title: "MakhanaPhool — A Better Way to Snack",
     description:
       "Premium roasted makhana, thoughtfully roasted and seasoned with globally inspired flavours.",
-    images: [{ url: "/images/hero-pouches.jpg", width: 1392, height: 752, alt: "MakhanaPhool premium roasted makhana pouches" }],
+    images: [{ url: `${siteUrl}/images/hero-pouches.jpg`, width: 1392, height: 752, alt: "MakhanaPhool premium roasted makhana pouches" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "MakhanaPhool — A Better Way to Snack",
     description: "Premium roasted makhana in ten globally inspired flavours.",
-    images: ["/images/hero-pouches.jpg"],
+    images: [`${siteUrl}/images/hero-pouches.jpg`],
   },
   robots: { index: true, follow: true },
 };

@@ -92,7 +92,7 @@ export function Checkout() {
 
     saveOrder(order);
     cart.clear();
-    router.push(`/order/${order.id}`);
+    router.push(`/order?id=${order.id}`);
   }
 
   if (cart.count === 0) {

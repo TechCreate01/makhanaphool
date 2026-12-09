@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
+import { asset } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Our Story",
@@ -59,7 +60,7 @@ export default function OurStoryPage() {
           </div>
           <div className="relative min-h-[22rem] lg:min-h-[38rem]">
             <Image
-              src="/images/roasting.jpg"
+              src={asset("/images/roasting.jpg")}
               alt="Hands holding a bowl of freshly roasted makhana"
               fill
               priority
@@ -135,7 +136,7 @@ export default function OurStoryPage() {
       <section className="shell grid items-center gap-12 py-16 md:py-24 lg:grid-cols-2">
         <Reveal className="relative order-2 lg:order-1">
           <div className="relative aspect-[4/5] overflow-hidden rounded-t-[12rem] rounded-b-2xl">
-            <Image src="/images/makhana-bowl.jpg" alt="A bowl of roasted makhana" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+            <Image src={asset("/images/makhana-bowl.jpg")} alt="A bowl of roasted makhana" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
           </div>
         </Reveal>
         <Reveal delay={100} className="order-1 lg:order-2">

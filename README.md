@@ -2,14 +2,31 @@
 
 Premium flavoured makhana storefront built with Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS v4.
 
+**Live site:** https://techcreate01.github.io/makhanaphool/
+
 ## Run locally
 
 ```bash
 npm install
 npm run dev      # http://localhost:3000
-npm run build    # production build
-npm start
 ```
+
+## Build & deploy (GitHub Pages)
+
+The site is a static export served from the `gh-pages` branch at `/makhanaphool/`.
+
+```bash
+NEXT_PUBLIC_BASE_PATH=/makhanaphool \
+NEXT_PUBLIC_SITE_URL=https://techcreate01.github.io/makhanaphool \
+npm run build
+
+# publish the exported site
+cp -r out/. /tmp/ghp && cd /tmp/ghp && git init -b gh-pages \
+  && git add -A && git commit -m "Deploy" \
+  && git push -f <repo-url> gh-pages
+```
+
+On Windows Git Bash, prefix the build command with `MSYS_NO_PATHCONV=1` so the base path is not rewritten to a Windows path. Add a `.nojekyll` file to the export root (already included in the published branch).
 
 ## What is implemented
 
@@ -29,3 +46,7 @@ This build has **no backend**. Cart, orders, account, subscribers and enquiries 
 4. Wire the newsletter to an email provider and install server-side admin auth.
 
 `/admin` preview passcode: `makhana2026`.
+
+## Hosting notes
+
+GitHub Pages serves the static export; there is no server runtime. The Netlify project created during setup is private by default at the account level and is not used for the public link.
