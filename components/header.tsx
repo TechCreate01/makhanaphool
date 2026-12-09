@@ -91,7 +91,7 @@ export function Header() {
                 <path d="M2 6h18M2 11h18M2 16h12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
               </svg>
             </button>
-            <Link href="/" aria-label="MakhanaPhool home">
+            <Link href="/" aria-label="MAKHO home">
               <Logo />
             </Link>
           </div>

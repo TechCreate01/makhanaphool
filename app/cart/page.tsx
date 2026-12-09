@@ -3,7 +3,7 @@ import { CartPage } from "@/components/cart-page";
 
 export const metadata: Metadata = {
   title: "Your Basket",
-  description: "Review your MakhanaPhool basket, apply a discount code and estimate shipping before checkout.",
+  description: "Review your MAKHO basket, apply a discount code and estimate shipping before checkout.",
   robots: { index: false, follow: true },
 };
 

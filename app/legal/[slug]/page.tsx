@@ -88,7 +88,7 @@ export default async function LegalPage({ params }: { params: Promise<{ slug: st
 
           <div className="mt-12 border-t hairline pt-6 text-[11px] leading-relaxed text-forest/40">
             Questions about this document? Email{" "}
-            <span className="font-semibold text-forest/65">hello@makhanaphool.com</span> or see the{" "}
+            <span className="font-semibold text-forest/65">hello@makho.com</span> or see the{" "}
             <Link href="/contact" className="underline underline-offset-2">contact page</Link>.
           </div>
         </article>

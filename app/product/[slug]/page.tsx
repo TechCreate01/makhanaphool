@@ -23,7 +23,7 @@ export async function generateMetadata({
     description: `${product.description} From $${price?.toFixed(2)}.`,
     alternates: { canonical: `/product/${product.slug}` },
     openGraph: {
-      title: `${product.name} · MakhanaPhool`,
+      title: `${product.name} · MAKHO`,
       description: product.description,
       images: [{ url: "/images/hero-pouches.jpg", alt: product.name }],
     },
@@ -44,7 +44,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     "@type": "Product",
     name: product.name,
     description: product.description,
-    brand: { "@type": "Brand", name: "MakhanaPhool" },
+    brand: { "@type": "Brand", name: "MAKHO" },
     category: product.category,
     aggregateRating: {
       "@type": "AggregateRating",

@@ -6,7 +6,7 @@ import { Reveal } from "@/components/reveal";
 export const metadata: Metadata = {
   title: "Contact & FAQs",
   description:
-    "Contact MakhanaPhool about orders, ingredients, shipping or corporate gifting. Business email, WhatsApp, address and answers to common questions.",
+    "Contact MAKHO about orders, ingredients, shipping or corporate gifting. Business email, WhatsApp, address and answers to common questions.",
   alternates: { canonical: "/contact" },
 };
 
@@ -69,7 +69,7 @@ export default function ContactPage() {
               <dl className="mt-4 space-y-4 text-[13px]">
                 <div>
                   <dt className="text-[10px] font-semibold tracking-[0.12em] text-forest/40 uppercase">Email</dt>
-                  <dd className="mt-1 font-medium">hello@makhanaphool.com</dd>
+                  <dd className="mt-1 font-medium">hello@makho.com</dd>
                 </div>
                 <div>
                   <dt className="text-[10px] font-semibold tracking-[0.12em] text-forest/40 uppercase">WhatsApp</dt>
@@ -78,7 +78,7 @@ export default function ContactPage() {
                 <div>
                   <dt className="text-[10px] font-semibold tracking-[0.12em] text-forest/40 uppercase">Registered address</dt>
                   <dd className="mt-1 leading-relaxed text-forest/65">
-                    MakhanaPhool Foods Pvt. Ltd.<br />
+                    MAKHO Foods Pvt. Ltd.<br />
                     Address to be confirmed<br />
                     Darbhanga, Bihar, India
                   </dd>

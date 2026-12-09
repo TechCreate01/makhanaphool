@@ -6,7 +6,7 @@ export type LegalDoc = {
   sections: { heading: string; body: string[]; list?: string[] }[];
 };
 
-const entity = "MakhanaPhool Foods [entity details to be confirmed]";
+const entity = "MAKHO Foods [entity details to be confirmed]";
 
 export const legalDocs: LegalDoc[] = [
   {
@@ -14,12 +14,12 @@ export const legalDocs: LegalDoc[] = [
     title: "Privacy Policy",
     updated: "1 December 2026",
     intro:
-      "This policy explains what personal data we collect when you browse or order from MakhanaPhool, why we collect it, how long we keep it and the rights you have. It is a working draft and must be reviewed for each market we sell into, including UK GDPR, EU GDPR, CCPA/CPRA, PIPEDA and UAE data protection law.",
+      "This policy explains what personal data we collect when you browse or order from MAKHO, why we collect it, how long we keep it and the rights you have. It is a working draft and must be reviewed for each market we sell into, including UK GDPR, EU GDPR, CCPA/CPRA, PIPEDA and UAE data protection law.",
     sections: [
       {
         heading: "Who we are",
         body: [
-          `${entity} is the data controller for personal data collected through this website. Our contact address for privacy matters is privacy@makhanaphool.com. Company number and registered office are to be confirmed before launch.`,
+          `${entity} is the data controller for personal data collected through this website. Our contact address for privacy matters is privacy@makho.com. Company number and registered office are to be confirmed before launch.`,
         ],
       },
       {
@@ -57,7 +57,7 @@ export const legalDocs: LegalDoc[] = [
         heading: "Your rights",
         body: [
           "Depending on where you live, you may have the right to access, correct, delete, restrict or object to processing of your data, to data portability, and to withdraw consent. You also have the right to complain to your local supervisory authority.",
-          "To exercise a right, email privacy@makhanaphool.com. We respond within one month, or the period required locally. We will need to verify your identity before acting on a request.",
+          "To exercise a right, email privacy@makho.com. We respond within one month, or the period required locally. We will need to verify your identity before acting on a request.",
         ],
       },
       {
@@ -114,7 +114,7 @@ export const legalDocs: LegalDoc[] = [
       {
         heading: "Intellectual property",
         body: [
-          "The MakhanaPhool name, logo, copy, photography and packaging designs are our property or used under licence. You may not reproduce them commercially without written permission.",
+          "The MAKHO name, logo, copy, photography and packaging designs are our property or used under licence. You may not reproduce them commercially without written permission.",
         ],
       },
       {
@@ -180,7 +180,7 @@ export const legalDocs: LegalDoc[] = [
       {
         heading: "Lost, damaged or delayed parcels",
         body: [
-          "If tracking shows no movement for ten business days, contact hello@makhanaphool.com and we will open a carrier investigation. If a parcel arrives damaged, send photographs of the outer carton and pack within 48 hours so we can replace or refund.",
+          "If tracking shows no movement for ten business days, contact hello@makho.com and we will open a carrier investigation. If a parcel arrives damaged, send photographs of the outer carton and pack within 48 hours so we can replace or refund.",
         ],
       },
       {
@@ -201,7 +201,7 @@ export const legalDocs: LegalDoc[] = [
       {
         heading: "Freshness guarantee",
         body: [
-          "If a pack arrives damaged, stale, mislabelled or not as described, contact hello@makhanaphool.com within 30 days of delivery with your order number and photographs. We will replace the item or refund it to the original payment method.",
+          "If a pack arrives damaged, stale, mislabelled or not as described, contact hello@makho.com within 30 days of delivery with your order number and photographs. We will replace the item or refund it to the original payment method.",
         ],
       },
       {
@@ -298,7 +298,7 @@ export const legalDocs: LegalDoc[] = [
     title: "Food Safety Information",
     updated: "1 December 2026",
     intro:
-      "This page describes the intended food safety framework for MakhanaPhool products. Certifications and audit reports will be published once obtained.",
+      "This page describes the intended food safety framework for MAKHO products. Certifications and audit reports will be published once obtained.",
     sections: [
       {
         heading: "Manufacturing",
@@ -327,7 +327,7 @@ export const legalDocs: LegalDoc[] = [
       {
         heading: "Report a concern",
         body: [
-          "If you believe a product is unsafe, stop consuming it and email hello@makhanaphool.com with the batch code and photographs. We respond to safety reports within one business day.",
+          "If you believe a product is unsafe, stop consuming it and email hello@makho.com with the batch code and photographs. We respond to safety reports within one business day.",
         ],
       },
     ],

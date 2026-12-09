@@ -304,7 +304,7 @@ export function Checkout() {
             <div className="mt-5 space-y-2 border-t hairline pt-4 text-[10.5px] leading-relaxed text-forest/45">
               <p>· Dispatch within 1–2 business days</p>
               <p>· Freshness guarantee — 30 days</p>
-              <p>· Questions? hello@makhanaphool.com</p>
+              <p>· Questions? hello@makho.com</p>
             </div>
           </div>
         </aside>

@@ -108,7 +108,7 @@ export default function HomePage() {
         <div className="relative h-[74vh] min-h-[540px] w-full lg:h-[calc(100svh-7rem)]">
           <Image
             src={asset("/images/hero-pouches.jpg")}
-            alt="MakhanaPhool premium roasted makhana pouches on a warm cream surface"
+            alt="MAKHO premium roasted makhana pouches on a warm cream surface"
             fill
             priority
             sizes="100vw"
@@ -465,7 +465,7 @@ export default function HomePage() {
       <section className="shell pb-20 md:pb-28">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="eyebrow text-forest/45">@makhanaphool</p>
+            <p className="eyebrow text-forest/45">@makho</p>
             <h2 className="mt-2 font-display text-2xl font-bold tracking-tight">From the feed</h2>
           </div>
           <p className="text-[10px] text-forest/35">Placeholder tiles — connect Instagram for the live feed.</p>
@@ -475,7 +475,7 @@ export default function HomePage() {
             { src: asset("/images/makhana-bowl.jpg"), alt: "Close-up of roasted makhana" },
             { src: asset("/images/roasting.jpg"), alt: "Makhana roasting process" },
             { src: asset("/images/gift-box.jpg"), alt: "Gift box of makhana" },
-            { src: asset("/images/hero-pouches.jpg"), alt: "MakhanaPhool pouches" },
+            { src: asset("/images/hero-pouches.jpg"), alt: "MAKHO pouches" },
           ].map((img) => (
             <div key={img.src} className="group relative aspect-square overflow-hidden rounded-lg">
               <Image src={img.src} alt={img.alt} fill sizes="(min-width: 640px) 20vw, 50vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -516,7 +516,7 @@ export default function HomePage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "ItemList",
-            name: "MakhanaPhool bestsellers",
+            name: "MAKHO bestsellers",
             itemListElement: allProducts.slice(0, 6).map((p, i) => ({
               "@type": "ListItem",
               position: i + 1,

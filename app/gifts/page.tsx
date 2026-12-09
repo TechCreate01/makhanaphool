@@ -49,7 +49,7 @@ export default function GiftsPage() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-t-[9rem] rounded-b-2xl">
             <Image
               src={asset("/images/gift-box.jpg")}
-              alt="MakhanaPhool premium gift box with four pouches"
+              alt="MAKHO premium gift box with four pouches"
               fill
               priority
               sizes="(min-width: 768px) 45vw, 100vw"
@@ -132,7 +132,7 @@ export default function GiftsPage() {
               binding quote.
             </div>
             <p className="mt-6 text-[11px] text-forest/45">
-              Prefer email? <span className="font-semibold text-forest/70">hello@makhanaphool.com</span>
+              Prefer email? <span className="font-semibold text-forest/70">hello@makho.com</span>
             </p>
           </Reveal>
 

@@ -89,7 +89,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-cream/10 pt-6">
-          <p className="text-[11px] text-cream/40">© {new Date().getFullYear()} MakhanaPhool. All rights reserved.</p>
+          <p className="text-[11px] text-cream/40">© {new Date().getFullYear()} MAKHO. All rights reserved.</p>
           <div className="flex items-center gap-5 text-[10px] font-semibold uppercase tracking-[0.16em] text-cream/50">
             <span>Instagram</span>
             <span>TikTok</span>

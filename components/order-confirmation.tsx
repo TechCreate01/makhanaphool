@@ -163,7 +163,7 @@ export function OrderConfirmation() {
 
           <div className="mt-4 text-[11px] leading-relaxed text-forest/45">
             Need to change something? Email{" "}
-            <span className="font-semibold text-forest/70">hello@makhanaphool.com</span> within 12 hours
+            <span className="font-semibold text-forest/70">hello@makho.com</span> within 12 hours
             with your order number.
           </div>
         </aside>

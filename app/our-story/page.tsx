@@ -7,7 +7,7 @@ import { asset } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Our Story",
   description:
-    "MakhanaPhool began with a pond in Bihar, a family roasting recipe and a simple question: why isn't the world snacking on this? Read how we built a premium makhana brand for international shelves.",
+    "MAKHO began with a pond in Bihar, a family roasting recipe and a simple question: why isn't the world snacking on this? Read how we built a premium makhana brand for international shelves.",
   alternates: { canonical: "/our-story" },
 };
 
@@ -35,7 +35,7 @@ const timeline = [
   {
     year: "Now",
     title: "Built for the world",
-    copy: "MakhanaPhool is designed for international shelves from day one — flavour-forward, clean-label, and labelled for the markets we actually ship to.",
+    copy: "MAKHO is designed for international shelves from day one — flavour-forward, clean-label, and labelled for the markets we actually ship to.",
   },
 ];
 
@@ -52,7 +52,7 @@ export default function OurStoryPage() {
                 <br /> A shelf near you.
               </h1>
               <p className="mt-6 text-[15px] leading-relaxed text-forest/65">
-                MakhanaPhool is a premium flavoured makhana brand built between India and Europe, with
+                MAKHO is a premium flavoured makhana brand built between India and Europe, with
                 one ambition: to make this extraordinary little seed a normal part of snacking
                 everywhere.
               </p>

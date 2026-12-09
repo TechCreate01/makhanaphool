@@ -5,7 +5,7 @@ import { countries } from "@/lib/shipping";
 
 type Mode = "contact" | "corporate";
 
-const businessEmail = "hello@makhanaphool.com";
+const businessEmail = "hello@makho.com";
 
 export function EnquiryForm({ mode = "contact" }: { mode?: Mode }) {
   const [values, setValues] = useState<Record<string, string>>({});

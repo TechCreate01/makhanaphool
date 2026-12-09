@@ -20,7 +20,7 @@ export function Logo({ light = false, compact = false }: { light?: boolean; comp
     <span className={`inline-flex items-center gap-2.5 ${light ? "text-cream" : "text-forest"}`}>
       <LogoMark className="h-8 w-8 shrink-0" />
       <span className="leading-none">
-        <span className="block font-display text-[15px] font-bold tracking-[0.18em] uppercase">Makhanaphool</span>
+        <span className="block font-display text-[15px] font-bold tracking-[0.18em] uppercase">MAKHO</span>
         {!compact && (
           <span className={`mt-1 block text-[8px] font-semibold tracking-[0.34em] uppercase ${light ? "text-cream/55" : "text-forest/50"}`}>
             Premium Roasted Makhana

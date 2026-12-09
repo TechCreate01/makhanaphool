@@ -25,8 +25,8 @@ const siteUrl = SITE_URL;
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "MakhanaPhool — A Better Way to Snack | Premium Roasted Makhana",
-    template: "%s · MakhanaPhool",
+    default: "MAKHO — A Better Way to Snack | Premium Roasted Makhana",
+    template: "%s · MAKHO",
   },
   description:
     "Premium roasted makhana (fox nuts) in ten globally inspired flavours. Light, crunchy, plant-based snacking — shipped from small-batch roasteries to the US, UK, Canada, UAE, Australia and the EU.",
@@ -41,15 +41,15 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     type: "website",
-    siteName: "MakhanaPhool",
-    title: "MakhanaPhool — A Better Way to Snack",
+    siteName: "MAKHO",
+    title: "MAKHO — A Better Way to Snack",
     description:
       "Premium roasted makhana, thoughtfully roasted and seasoned with globally inspired flavours.",
-    images: [{ url: `${siteUrl}/images/hero-pouches.jpg`, width: 1392, height: 752, alt: "MakhanaPhool premium roasted makhana pouches" }],
+    images: [{ url: `${siteUrl}/images/hero-pouches.jpg`, width: 1392, height: 752, alt: "MAKHO premium roasted makhana pouches" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "MakhanaPhool — A Better Way to Snack",
+    title: "MAKHO — A Better Way to Snack",
     description: "Premium roasted makhana in ten globally inspired flavours.",
     images: [`${siteUrl}/images/hero-pouches.jpg`],
   },
@@ -65,7 +65,7 @@ export const viewport: Viewport = {
 const organisationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "MakhanaPhool",
+  name: "MAKHO",
   url: siteUrl,
   logo: `${siteUrl}/images/hero-pouches.jpg`,
   description:
@@ -76,7 +76,7 @@ const organisationSchema = {
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "MakhanaPhool",
+  name: "MAKHO",
   url: siteUrl,
   potentialAction: {
     "@type": "SearchAction",

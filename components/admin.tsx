@@ -99,7 +99,7 @@ export function Admin() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `makhanaphool-sales-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `makho-sales-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     URL.revokeObjectURL(url);
     notify("Sales report downloaded");
